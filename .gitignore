@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.env
+secret.key
+backups/
+logs/
+*.csv
+*.enc
+23K-0527_Assignment4/
+.ipynb_checkpoints/
+report/_report_build.html

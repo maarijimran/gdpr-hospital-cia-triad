@@ -1,0 +1,10 @@
+streamlit>=1.40
+mysql-connector-python>=9.0
+cryptography>=42.0
+pandas>=2.2
+python-dotenv>=1.0
+matplotlib>=3.8
+ipykernel>=6.29
+playwright>=1.45
+markdown>=3.6
+pypdf>=4.0
